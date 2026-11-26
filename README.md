@@ -58,7 +58,8 @@ A prebuilt `Window.exe` is also in the repo.
 | `Window.h`, `Window.rc`, `rgbguy.ico` | Resource IDs, resource script, app icon |
 | `imgui*.cpp`, `imgui*.h`, `imstb_*.h` | [Dear ImGui](https://github.com/ocornut/imgui) with the Win32 + OpenGL2 backends |
 | `run.bat` | Build-and-run script |
-| `itch/` | Cover, banner and page text for the itch.io page |
+| `itch/` | itch.io page kit: `page.md` (paste-ready text), `CHECKLIST.md`, cover, banner, background |
+| `release/` | `README.txt` and `THIRD_PARTY_LICENSES.txt` that go in the download zip |
 
 ## Credits
 
