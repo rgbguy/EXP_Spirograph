@@ -104,7 +104,7 @@ UI by [Dear ImGui](https://github.com/ocornut/imgui) (Omar Cornut, MIT licence).
 | Classification | Tools |
 | Release status | Released |
 | Pricing | Free (or "$0 or donate" if you'd like tips) |
-| Upload | Tick **Windows** on the file. A clear file name helps, e.g. `SpirographMaker-Windows.zip` |
+| Upload | Upload `itch/SpirographMaker-Windows.zip` (not in git, made locally), tick **Windows**, and delete the old file. New build: the window title is "rgbguy's Spirograph Maker" and the icon is your gamepad logo |
 | Tags (max 10) | `spirograph`, `generative-art`, `procedural-generation`, `math`, `geometry`, `abstract`, `relaxing`, `opengl`, `cpp`, `imgui` |
 | Made with | C++, OpenGL, Dear ImGui |
 | Inputs | Keyboard, Mouse |
