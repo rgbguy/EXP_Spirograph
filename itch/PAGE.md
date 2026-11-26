@@ -9,7 +9,8 @@ Everything below goes into **Edit project** or **Edit theme** on itch.io. To kee
 | itch field | File | Size |
 |---|---|---|
 | Cover image (Edit project, right column) | `itch/cover.png` | 630 × 500 (itch's recommended size) |
-| Banner (Edit theme → Images → Banner) | `itch/banner.png` | 960 × 300 (fits the default 960 px column) |
+| Banner (Edit theme → Images → Banner) | `itch/banner.png` | 960 × 300, transparent: it has no box of its own and melts into the page background |
+| Background image (Edit theme → Images → Background, repeat) | `itch/background.png` | 512 × 512 tile, the same one as your profile |
 | Screenshots (Edit project, right column), in this order | `screenshots/spirograph.gif`, `screenshots/controls.png`, `screenshots/ribbons.png`, `screenshots/moire.png` | 1920 × 1080 stills; the GIF is 640 × 360, 0.2 MB |
 
 itch recommends 3 to 5 screenshots. A GIF counts as one, and the first screenshot is the one shown in pop-ups on browse pages.
@@ -117,8 +118,10 @@ UI by [Dear ImGui](https://github.com/ocornut/imgui) (Omar Cornut, MIT licence).
 
 | Setting | Value |
 |---|---|
-| BG / BG2 | `#000000` / `#000000` (matches the banner) |
-| Text | `#E6E6E6` |
+| BG | `#0B0D16` (your profile's base colour) |
+| Background image | `itch/background.png`, repeat |
+| BG2 | `#0B0D16`, BG2 alpha about 80% (More options). The tile shows faintly through the column, and the transparent banner sits on it with no edge. |
+| Text | `#EEF1F8` |
 | Link / Buttons | `#FFB347` (the trail's orange) |
 | Header font / Body font | Inter (Google Fonts) |
 | Screenshots | Sidebar |
